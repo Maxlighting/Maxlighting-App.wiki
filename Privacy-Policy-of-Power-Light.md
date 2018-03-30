@@ -1,4 +1,4 @@
-This privacy statement describes how Max Lighting (“us” or “we”) collects and uses the personal information you provide on our application, services, and site.
+This privacy statement describes how Power Light (“us” or “we”) collects and uses the personal information you provide on our application, services, and site.
 By using Application, the Services or the Site, you consent to the privacy practices described in this Policy.
  
 1. Information Collection
